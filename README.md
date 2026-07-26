@@ -1,2 +1,2 @@
 # logit-lends
-SAEをLLMモデルのhidden_stateを細かく見る用
+SAEを用いてLLMモデルのhidden_stateの詳細な確認用のリポジトリ
